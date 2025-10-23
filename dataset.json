@@ -1,0 +1,392 @@
+{
+  "bağışıklık": {
+    "açıklama": "Bağışıklık Sistemi Güçlendirme",
+    "bilgi": "Bağışıklık sistemi vücudu hastalıklara karşı korur. Düzenli uyku, dengeli beslenme ve egzersizle güçlendirilebilir. Bağışıklık sistemi, vücudunuzu bakteri, virüs, mantar ve parazit gibi zararlı mikroorganizmalara karşı koruyan karmaşık bir ağdır.",
+    "öneriler": [
+      "C vitamini içeren portakal, limon, kivi gibi besinler tüketin",
+      "Günde 7-8 saat kaliteli uyku uyuyun",
+      "Stresi yönetmek için meditasyon veya yoga yapın",
+      "Günde en az 2 litre su için",
+      "Haftada 3-4 kez 30 dakika egzersiz yapın",
+      "Probiyotik gıdalar tüketin",
+      "D vitamini seviyenizi kontrol ettirin"
+    ]
+  },
+  "soğuk algınlığı": {
+    "açıklama": "Soğuk Algınlığı ve Grip",
+    "bilgi": "Soğuk algınlığı virüslerin neden olduğu üst solunum yolu enfeksiyonudur. Burun akıntısı, hapşırık, boğaz ağrısı, öksürük ve hafif ateş ile kendini gösterir. Grip ise daha şiddetli belirtilerle seyreder.",
+    "öneriler": [
+      "Bol dinlenin ve vücudunuzun iyileşmesine izin verin",
+      "C vitamini takviyesi alın",
+      "Sıvı tüketimini artırın, özellikle ılık içecekler tercih edin",
+      "Ilık bitki çayları (ıhlamur, adaçayı) için",
+      "Burun tıkanıklığı için tuzlu su ile burun temizliği yapın",
+      "Odanızı nemlendirin",
+      "Ellerinizi sık sık yıkayın"
+    ]
+  },
+  "migren": {
+    "açıklama": "Migren Baş Ağrıları",
+    "bilgi": "Migren genellikle zonklayıcı, şiddetli baş ağrısına neden olan nörolojik bir durumdur. Işık ve sese hassasiyet, bulantı, kusma gibi belirtiler eşlik edebilir. Auralı ve aurasız olarak ikiye ayrılır.",
+    "öneriler": [
+      "Stresten uzak durun ve rahatlama teknikleri uygulayın",
+      "Düzenli uyku düzeni oluşturun",
+      "Parlak ışıklardan ve güneşten kaçının",
+      "Günde 2-3 litre su tüketin",
+      "Kafein alımını sınırlandırın",
+      "Tetikleyici gıdalardan (çikolata, peynir) uzak durun",
+      "Sessiz ve karanlık bir ortamda dinlenin"
+    ]
+  },
+  "stres": {
+    "açıklama": "Stres Yönetimi",
+    "bilgi": "Stres, vücudun çeşitli içsel ve dışsal uyaranlara verdiği otomatik tepkidir. Kronik stres bağışıklık sistemini zayıflatabilir, kalp hastalıkları riskini artırabilir ve mental sağlığı olumsuz etkileyebilir.",
+    "öneriler": [
+      "Derin nefes egzersizleri ve meditasyon yapın",
+      "Düzenli fiziksel aktivite stresi azaltır",
+      "Sosyal destek ağınızı güçlendirin",
+      "Zaman yönetimi becerilerinizi geliştirin",
+      "Hobiler edinin ve kendinize zaman ayırın",
+      "Sağlıklı beslenmeye özen gösterin",
+      "Profesyonel destek almaktan çekinmeyin"
+    ]
+  },
+  "beslenme": {
+    "açıklama": "Sağlıklı Beslenme",
+    "bilgi": "Dengeli beslenme, vücudun ihtiyaç duyduğu tüm besin ögelerini yeterli miktarda almasıdır. Sağlıklı beslenme kronik hastalıklardan korunmada, ideal kiloyu korumada ve genel sağlığı iyileştirmede kritik rol oynar.",
+    "öneriler": [
+      "Günde 5 porsiyon sebze ve meyve tüketin",
+      "İşlenmiş gıdalar ve fast food'dan kaçının",
+      "Yeterli protein (et, balık, baklagiller) alın",
+      "Sağlıklı yağlar (zeytinyağı, avokado, kuruyemiş) tüketin",
+      "Şeker ve tuz alımını sınırlandırın",
+      "Tam tahıllı ürünleri tercih edin",
+      "Öğün atlamamaya özen gösterin"
+    ]
+  },
+  "uyku": {
+    "açıklama": "Kaliteli Uyku Düzeni",
+    "bilgi": "Kaliteli uyku fiziksel ve zihinsel sağlık için hayati öneme sahiptir. Yetişkinlerin günde 7-9 saat uykuya ihtiyacı vardır. Kaliteli uyku hafızayı güçlendirir, bağışıklığı destekler ve hormon dengesini sağlar.",
+    "öneriler": [
+      "Her gün aynı saatte yatıp kalkmaya özen gösterin",
+      "Yatak odasını karanlık, sessiz ve serin tutun",
+      "Yatmadan 1 saat önce elektronik cihazlardan uzaklaşın",
+      "Akşam saatlerinde kafeinli içecekler tüketmeyin",
+      "Rahat bir yatak ve yastık kullanın",
+      "Yatmadan önce ılık duş alın",
+      "Gündüz şekerlemelerini 20 dakika ile sınırlandırın"
+    ]
+  },
+  "kalp sağlığı": {
+    "açıklama": "Kalp ve Damar Sağlığı",
+    "bilgi": "Kalp sağlığı, genel sağlığın en önemli göstergelerinden biridir. Kalp-damar hastalıkları dünyada en yaygın ölüm nedenlerindendir. Sağlıklı yaşam tarzı ile kalp hastalığı riski azaltılabilir.",
+    "öneriler": [
+      "Haftada 150 dakika orta tempolu egzersiz yapın",
+      "Doymuş yağ ve trans yağ tüketimini azaltın",
+      "Tansiyonunuzu düzenli olarak kontrol ettirin",
+      "Sigara ve alkolden uzak durun",
+      "Stres yönetimi teknikleri öğrenin",
+      "Lifli gıdalar tüketin",
+      "Düzenli doktor kontrollerinizi aksatmayın"
+    ]
+  },
+  "diyabet": {
+    "açıklama": "Diyabet Yönetimi",
+    "bilgi": "Diyabet, kan şekeri seviyelerinin yüksek olması ile karakterize kronik bir hastalıktır. Tip 1 ve Tip 2 olmak üzere iki ana türü vardır. Doğru yönetilmezse ciddi komplikasyonlara yol açabilir.",
+    "öneriler": [
+      "Düzenli kan şekeri takibi yapın",
+      "Dengeli ve düzenli öğünlerle beslenin",
+      "Haftada en az 150 dakika fiziksel aktivite yapın",
+      "Doktor kontrollerini ve testlerini aksatmayın",
+      "İlaçlarınızı reçete edildiği şekilde kullanın",
+      "Komplikasyon belirtilerini öğrenin",
+      "Ayak bakımınıza özen gösterin"
+    ]
+  },
+  "cilt sağlığı": {
+    "açıklama": "Cilt Bakımı ve Sağlığı",
+    "bilgi": "Cilt sağlığı, genel sağlığın yansımasıdır ve düzenli bakım gerektirir. Cilt vücudun en büyük organıdır ve çevresel faktörlerden korunma sağlar. Doğru cilt bakımı erken yaşlanmayı önler ve cilt kanseri riskini azaltır.",
+    "öneriler": [
+      "Güneş koruyucu kullanın (SPF 30+)",
+      "Cildinizi düzenli nemlendirin",
+      "Günde 8-10 bardak su için",
+      "Antioksidan içeren besinler tüketin",
+      "Sigara ve aşırı alkolden uzak durun",
+      "Cilt temizliğine özen gösterin",
+      "Düzenli cilt muayenesi yaptırın"
+    ]
+  },
+  "eklem ağrıları": {
+    "açıklama": "Eklem ve Kas Ağrıları",
+    "bilgi": "Eklem ağrıları hareket kabiliyetini etkileyen yaygın bir sağlık sorunudur. Artrit, bursit, tendinit gibi çeşitli nedenleri olabilir. Yaşlanma, aşırı kullanım, yaralanmalar ve bazı hastalıklar eklem ağrılarına yol açabilir.",
+    "öneriler": [
+      "Düzenli, hafif egzersizler yapın",
+      "Sağlıklı kilonuzu koruyun",
+      "Doğru duruş pozisyonlarına dikkat edin",
+      "Omega-3 takviyeleri alın",
+      "Ağır yük kaldırmaktan kaçının",
+      "Sıcak ve soğuk kompres uygulayın",
+      "Doktor önerisiyle fizik tedavi alın"
+    ]
+  },
+  "sindirim": {
+    "açıklama": "Sindirim Sistemi Sağlığı",
+    "bilgi": "Sindirim sistemi sağlığı, genel sağlık durumunu doğrudan etkiler. Sağlıklı bir sindirim sistemi besinlerin emilimini sağlar, bağışıklık sistemini destekler ve atıkların vücuttan uzaklaştırılmasını kolaylaştırır.",
+    "öneriler": [
+      "Lifli gıdalar (sebze, meyve, tam tahıllar) tüketin",
+      "Günde 2-3 litre su için",
+      "Düzenli egzersiz yapın",
+      "Stresten uzak durun",
+      "Probiyotik gıdalar (yoğurt, kefir) tüketin",
+      "Yavaş yemek yiyin ve iyi çiğneyin",
+      "Öğün atlamamaya özen gösterin"
+    ]
+  },
+  "göz sağlığı": {
+    "açıklama": "Göz Bakımı ve Sağlığı",
+    "bilgi": "Göz sağlığı, yaşam kalitesini doğrudan etkileyen önemli bir konudur. Düzenli göz muayeneleri görme kaybına neden olabilecek hastalıkların erken teşhisinde kritik rol oynar. UV ışınları, dijital ekranlar ve yaşlanma göz sağlığını etkileyen faktörlerdir.",
+    "öneriler": [
+      "Yılda bir kez göz muayenesi yaptırın",
+      "Dijital ekran kullanımını sınırlandırın",
+      "UV korumalı güneş gözlüğü kullanın",
+      "Omega-3, A, C, E vitaminleri alın",
+      "Gözlerinizi düzenli dinlendirin",
+      "Kontakt lens bakımına dikkat edin",
+      "Sigara kullanmayın"
+    ]
+  },
+  "alerjiler": {
+    "açıklama": "Alerjik Reaksiyonlar",
+    "bilgi": "Alerjiler, bağışıklık sisteminin normalde zararsız maddelere aşırı tepki vermesidir. Polen, toz akarları, hayvan tüyleri, bazı gıdalar ve ilaçlar yaygın alerjenlerdir. Alerjiler hafiften şiddetliye kadar değişen belirtilere neden olabilir.",
+    "öneriler": [
+      "Alerjenlerden mümkün olduğunca uzak durun",
+      "Doktorunuzun önerdiği ilaçları düzenli kullanın",
+      "Ev tozu akarlarına karşı önlem alın",
+      "Polen mevsiminde pencere ve kapıları kapalı tutun",
+      "Alerji testi yaptırarak tetikleyicilerinizi öğrenin",
+      "Hava temizleyici cihaz kullanın",
+      "Yatak çarşaflarınızı sık sık yıkayın"
+    ]
+  },
+  "kolesterol": {
+    "açıklama": "Kolesterol Kontrolü",
+    "bilgi": "Kolesterol seviyelerinin dengede tutulması kalp sağlığı için önemlidir. Yüksek kolesterol damarlarda plak oluşumuna neden olarak kalp krizi ve felç riskini artırır. LDL 'kötü', HDL ise 'iyi' kolesterol olarak bilinir.",
+    "öneriler": [
+      "Doymuş yağ ve trans yağ tüketimini azaltın",
+      "Lifli gıdalar (yulaf, baklagiller) tüketin",
+      "Haftada en az 150 dakika egzersiz yapın",
+      "Sağlıklı kilonuzu koruyun",
+      "Sigara ve aşırı alkolden uzak durun",
+      "Balık ve kuruyemiş tüketin",
+      "Düzenli kolesterol testi yaptırın"
+    ]
+  },
+  "tansiyon": {
+    "açıklama": "Tansiyon Kontrolü",
+    "bilgi": "Kan basıncının normal seviyelerde tutulması kalp sağlığı için kritiktir. Yüksek tansiyon (hipertansiyon) kalp krizi, felç, böbrek hastalığı gibi ciddi sağlık sorunlarına yol açabilir. Tansiyon 120/80 mmHg'nin altında olmalıdır.",
+    "öneriler": [
+      "Günlük tuz tüketimini 5 gramın altında tutun",
+      "Düzenli fiziksel aktivite yapın",
+      "Stres yönetimi teknikleri uygulayın",
+      "Dengeli ve sağlıklı beslenin",
+      "Düzenli tansiyon ölçümü yapın",
+      "Sigara ve alkolden uzak durun",
+      "İlaçlarınızı doktorunuzun önerdiği şekilde kullanın"
+    ]
+  },
+  "kronik yorgunluk": {
+    "açıklama": "Kronik Yorgunluk Sendromu",
+    "bilgi": "Sürekli yorgunluk hissi ve enerji eksikliği ile karakterize bir durumdur. 6 aydan uzun süren, dinlenmekle geçmeyen yorgunluk hissidir. Konsantrasyon güçlüğü, kas ağrıları, baş ağrısı gibi belirtiler eşlik edebilir.",
+    "öneriler": [
+      "Düzenli uyku düzeni oluşturun",
+      "Stres yönetimi teknikleri öğrenin",
+      "Dengeli ve besleyici gıdalarla beslenin",
+      "Hafif egzersizler (yürüyüş, yoga) yapın",
+      "Doktor kontrolünden geçin",
+      "Günlük aktivitelerinizi planlayın",
+      "Destek gruplarına katılın"
+    ]
+  },
+  "osteoporoz": {
+    "açıklama": "Kemik Sağlığı ve Osteoporoz",
+    "bilgi": "Kemik yoğunluğunun azalması ile karakterize bir kemik hastalığıdır. Kemiklerin kırılgan hale gelmesine neden olur. Özellikle menopoz sonrası kadınlarda ve yaşlı bireylerde daha sık görülür. Düzenli egzersiz ve yeterli kalsiyum alımı önlenmesinde önemlidir.",
+    "öneriler": [
+      "Yeterli kalsiyum (süt ürünleri, yeşil yapraklılar) alın",
+      "D vitamini seviyenizi kontrol ettirin",
+      "Düzenli ağırlık taşıyıcı egzersizler yapın",
+      "Sigara ve aşırı alkolden uzak durun",
+      "Dengeli beslenin",
+      "Doktor kontrollerini aksatmayın",
+      "Düşme riskini azaltacak önlemler alın"
+    ]
+  },
+  "solunum": {
+    "açıklama": "Solunum Sistemi Sağlığı",
+    "bilgi": "Solunum sistemi sağlığı, yaşam kalitesini doğrudan etkiler. Akciğerler ve solunum yolları vücuda oksijen sağlar ve karbondioksiti uzaklaştırır. Sigara, hava kirliliği, enfeksiyonlar solunum sistemi sağlığını olumsuz etkiler.",
+    "öneriler": [
+      "Sigara ve kirli havadan uzak durun",
+      "Düzenli kardiyo egzersizleri yapın",
+      "Bol su için",
+      "Nefes egzersizleri yapın",
+      "Grip ve zatürre aşılarınızı yaptırın",
+      "Odanızı düzenli havalandırın",
+      "Toz ve kimyasallardan korunun"
+    ]
+  },
+  "mental sağlık": {
+    "açıklama": "Ruh ve Mental Sağlık",
+    "bilgi": "Mental sağlık, genel sağlığın ayrılmaz bir parçasıdır. Duygusal, psikolojik ve sosyal refahı içerir. İyi mental sağlık, stresle başa çıkabilme, üretken olma ve topluma katkıda bulunma yeteneğini etkiler.",
+    "öneriler": [
+      "Düzenli fiziksel aktivite yapın",
+      "Sosyal bağlarınızı güçlendirin",
+      "Stres yönetimi teknikleri öğrenin",
+      "Profesyonel destek almaktan çekinmeyin",
+      "Kendinize zaman ayırın ve hobiler edinin",
+      "Dengeli beslenin",
+      "Yeterli uyku uyuyun"
+    ]
+  },
+  "ağız sağlığı": {
+    "açıklama": "Ağız ve Diş Sağlığı",
+    "bilgi": "Ağız sağlığı genel sağlığın önemli bir göstergesidir. Kötü ağız sağlığı diyabet, kalp hastalıkları ve solunum yolu enfeksiyonları gibi ciddi sağlık sorunlarıyla ilişkilendirilmiştir. Düzenli diş kontrolleri erken teşhis için kritiktir.",
+    "öneriler": [
+      "Günde iki kez dişlerinizi fırçalayın",
+      "Yılda iki kez diş kontrolü yaptırın",
+      "Diş ipi kullanın",
+      "Şekerli ve asitli gıdaları sınırlandırın",
+      "Sigara ve tütün ürünlerinden uzak durun",
+      "Florürlü diş macunu kullanın",
+      "Dilinizi de fırçalayın"
+    ]
+  },
+  "kanser": {
+    "açıklama": "Kanserden Korunma",
+    "bilgi": "Kanserden korunmak için sağlıklı yaşam tarzı önemlidir. Kanser, hücrelerin kontrolsüz büyümesi ve yayılması sonucu oluşur. Erken teşhis birçok kanser türünde tedavi başarısını önemli ölçüde artırır. Tarama testleri hayat kurtarıcı olabilir.",
+    "öneriler": [
+      "Sigara ve tütün ürünlerinden uzak durun",
+      "Sağlıklı ve dengeli beslenin",
+      "Düzenli fiziksel aktivite yapın",
+      "Güneşten koruyucu önlemler alın",
+      "Düzenli check-up ve tarama testleri yaptırın",
+      "Alkol tüketimini sınırlandırın",
+      "Çevresel toksinlerden kaçının"
+    ]
+  },
+  "böbrek sağlığı": {
+    "açıklama": "Böbrek Sağlığı",
+    "bilgi": "Böbrekler vücudun temizlik merkezleridir. Kanı filtreler, atıkları uzaklaştırır, sıvı dengesini sağlar ve kan basıncını düzenler. Kronik böbrek hastalığı sıklıkla diyabet ve hipertansiyonla ilişkilidir.",
+    "öneriler": [
+      "Günde 2-3 litre su için",
+      "Tuz tüketimini azaltın",
+      "Düzenli egzersiz yapın",
+      "Sigara kullanmayın",
+      "Doktor kontrollerini aksatmayın",
+      "Ağrı kesicileri doktor kontrolünde kullanın",
+      "Kan şekeri ve tansiyonunuzu kontrol altında tutun"
+    ]
+  },
+  "karaciğer sağlığı": {
+    "açıklama": "Karaciğer Sağlığı",
+    "bilgi": "Karaciğer vücudun en önemli detoks organıdır. Besinlerin metabolize edilmesi, toksinlerin uzaklaştırılması, protein sentezi ve safra üretimi gibi hayati fonksiyonları vardır. Alkol, ilaçlar ve virüsler karaciğer sağlığını olumsuz etkileyebilir.",
+    "öneriler": [
+      "Alkol tüketimini sınırlandırın",
+      "Sağlıklı ve dengeli beslenin",
+      "Düzenli fiziksel aktivite yapın",
+      "İlaçları doktor kontrolünde kullanın",
+      "Hepatit aşılarınızı yaptırın",
+      "Toksinlerden kaçının",
+      "Düzenli karaciğer testleri yaptırın"
+    ]
+  },
+  "tiroid": {
+    "açıklama": "Tiroid Sağlığı",
+    "bilgi": "Tiroid bezi metabolizmayı düzenleyen önemli bir organdır. Boynun ön kısmında bulunur ve tiroid hormonları üretir. Hipertiroidi (fazla çalışma) ve hipotiroidi (az çalışma) metabolizmayı etkileyen yaygın tiroid bozukluklarıdır.",
+    "öneriler": [
+      "Düzenli tiroid testi yaptırın",
+      "İyotlu tuz kullanın (doktor önerisiyle)",
+      "Stres yönetimi teknikleri uygulayın",
+      "Dengeli ve sağlıklı beslenin",
+      "Doktor tavsiyelerine uyun",
+      "İlaçlarınızı düzenli kullanın",
+      "Tiroid belirtilerini takip edin"
+    ]
+  },
+  "romatizma": {
+    "açıklama": "Romatizmal Hastalıklar",
+    "bilgi": "Romatizma eklemleri ve bağ dokularını etkileyen hastalıklardır. Romatoid artrit, osteoartrit, lupus gibi 100'den fazla romatizmal hastalık bulunmaktadır. Ağrı, şişlik, hareket kısıtlılığı ve sertlik yaygın belirtilerdir.",
+    "öneriler": [
+      "Düzenli, hafif egzersizler yapın",
+      "Sağlıklı kilonuzu koruyun",
+      "Soğuk ve nemden korunun",
+      "Dengeli ve anti-inflamatuar beslenin",
+      "Doktor kontrolünde tedavi olun",
+      "Eklemleri koruyucu hareketler yapın",
+      "Yeterli dinlenin"
+    ]
+  },
+  "depresyon": {
+    "açıklama": "Depresyon ve Anksiyete",
+    "bilgi": "Depresyon ciddi bir ruh sağlığı sorunudur. Sürekli üzüntü, ilgi kaybı, enerji eksikliği, uyku ve iştah değişiklikleri ile karakterizedir. Anksiyete ise aşırı endişe ve korku hissidir. Her ikisi de tedavi edilebilir durumlardır.",
+    "öneriler": [
+      "Profesyonel psikolojik destek alın",
+      "Sosyal bağlarınızı güçlendirin",
+      "Düzenli egzersiz yapın",
+      "Sağlıklı ve dengeli beslenin",
+      "Kendinize zaman ayırın",
+      "Stres yönetimi teknikleri öğrenin",
+      "Uyku düzeninize dikkat edin"
+    ]
+  },
+  "obezite": {
+    "açıklama": "Obezite ile Mücadele",
+    "bilgi": "Obezite birçok hastalığın temel nedenidir. Vücut kitle indeksinin 30'un üzerinde olması obezite olarak tanımlanır. Diyabet, kalp hastalıkları, yüksek tansiyon ve bazı kanser türleri obezite ile yakından ilişkilidir.",
+    "öneriler": [
+      "Dengeli ve düzenli beslenin",
+      "Haftada 150-300 dakika egzersiz yapın",
+      "Porsiyon kontrolü yapın",
+      "Şekerli içecekler ve işlenmiş gıdalardan kaçının",
+      "Doktor ve diyetisyen desteği alın",
+      "Yavaş yemek yiyin",
+      "Yeterli su tüketin"
+    ]
+  },
+  "hamilelik": {
+    "açıklama": "Hamilelik ve Doğum Sonrası",
+    "bilgi": "Hamilelik dönemi özel bakım ve dikkat gerektirir. Anne ve bebek sağlığı için düzenli takip, doğru beslenme ve uygun egzersiz önemlidir. Doğum sonrası dönemde de annenin fiziksel ve duygusal iyiliği desteklenmelidir.",
+    "öneriler": [
+      "Düzenli doktor kontrollerine gidin",
+      "Dengeli ve besleyici gıdalarla beslenin",
+      "Doktor onayıyla hafif egzersizler yapın",
+      "Yeterli dinlenin ve uyuyun",
+      "Stresten uzak durun",
+      "Doğum öncesi vitaminleri alın",
+      "Doğum sonrası destek alın"
+    ]
+  },
+  "bebek sağlığı": {
+    "açıklama": "Bebek ve Çocuk Sağlığı",
+    "bilgi": "Bebek ve çocukların sağlıklı gelişimi için özen gösterilmelidir. İlk yıllardaki bakım ve beslenme çocuğun fiziksel, zihinsel ve duygusal gelişimini etkiler. Düzenli doktor kontrolleri ve aşılar çocuk sağlığı için hayati öneme sahiptir.",
+    "öneriler": [
+      "Düzenli çocuk doktoru kontrolleri yaptırın",
+      "Aşı takvimine uyun",
+      "Sağlıklı beslenme alışkanlıkları kazandırın",
+      "Hijyen kurallarına dikkat edin",
+      "Güvenli bir ev ortamı sağlayın",
+      "Yeterli uyku ve dinlenme sağlayın",
+      "Gelişim basamaklarını takip edin"
+    ]
+  },
+  "yaşlılık": {
+    "açıklama": "Yaşlılık ve Sağlıklı Yaşlanma",
+    "bilgi": "Yaşlılık döneminde sağlıklı kalmak için özel önlemler alınmalıdır. Kronik hastalıkların yönetimi, düşme riskinin azaltılması, sosyal bağların korunması ve zihinsel aktiviteler sağlıklı yaşlanmanın anahtarıdır.",
+    "öneriler": [
+      "Düzenli check-up ve tarama testleri yaptırın",
+      "Dengeli ve besleyici gıdalarla beslenin",
+      "Yaşa uygun hafif egzersizler yapın",
+      "Sosyal aktivitelere ve topluluklara katılın",
+      "Zihinsel aktivitelerle meşgul olun",
+      "Düşme riskini azaltacak önlemler alın",
+      "İlaç yönetimine dikkat edin"
+    ]
+  }
+}
