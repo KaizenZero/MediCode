@@ -1,0 +1,4 @@
+PyQt5>=5.15
+torch
+transformers>=4.56
+accelerate

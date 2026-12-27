@@ -1,7 +1,14 @@
+# Kullanım: python test.py [model klasörü veya Hugging Face adı]
+import os
+import sys
+
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
-MODEL_PATH = "C:/Users/tvzer/Desktop/Code/Proje/perfect_medicode"
+if len(sys.argv) > 1:
+    MODEL_PATH = sys.argv[1]
+else:
+    MODEL_PATH = os.environ.get("MEDICODE_MODEL", "gorkemgoknar/gpt2-small-turkish")
 
 # Model yükleme
 model = AutoModelForCausalLM.from_pretrained(MODEL_PATH)

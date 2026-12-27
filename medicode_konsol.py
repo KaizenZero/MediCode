@@ -1,11 +1,15 @@
-# medicode_asistan.py
+# medicode_konsol.py - Medicode'un terminalde çalışan sürümü
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 import json
 import os
 
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+# Kendi eğittiğiniz modeli kullanmak için MEDICODE_MODEL ortam değişkenine klasör yolunu yazın
+VARSAYILAN_MODEL = os.environ.get("MEDICODE_MODEL", "gorkemgoknar/gpt2-small-turkish")
+
 class MedicodeAsistan:
-    def __init__(self, model_path="./guaranteed_medicode", saglik_dosyasi="dataset.json"):
+    def __init__(self, model_path=VARSAYILAN_MODEL, saglik_dosyasi=os.path.join(KLASOR, "dataset.json")):
         print("🔄 Medicode Asistan yükleniyor...")
         
         # Model yükle

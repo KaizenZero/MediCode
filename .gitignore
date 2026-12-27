@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Eğitilmiş modeller ve eğitim çıktıları (büyük dosyalar)
+*_medicode/
+medicode_asistan/
+medicode_model/
+*.safetensors
+*.bin
+*.pt
+logs/
+wandb/
+
+# Kaydedilen sohbetler (kişisel sağlık bilgisi içerebilir)
+medicode_sohbet_*.txt
+
+# Gizli anahtarlar
+.env
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

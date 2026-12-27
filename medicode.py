@@ -1,13 +1,13 @@
 # medicode_v10_advanced.py
-import sys, random, json, os
+import sys, random, json, os, re, html
 from PyQt5.QtWidgets import (
     QApplication, QWidget, QVBoxLayout, QTextEdit, QLineEdit, QPushButton,
     QLabel, QHBoxLayout, QFileDialog, QComboBox, QDialog, QFormLayout, 
     QCalendarWidget, QScrollArea, QFrame, QGridLayout, QSizePolicy
 )
 from PyQt5.QtCore import Qt, QTimer, QPropertyAnimation, QEasingCurve, pyqtProperty
-from PyQt5.QtGui import QFont, QPixmap, QPainter, QColor, QLinearGradient
-from PyQt5.QtCore import QRect
+from PyQt5.QtGui import QFont, QPixmap, QPainter, QColor, QLinearGradient, QDesktopServices
+from PyQt5.QtCore import QRect, QUrl, QUrlQuery
 
 # Transformers ve torch importları
 try:
@@ -20,16 +20,18 @@ except ImportError as e:
     print("pip install torch transformers")
     TRANSFORMERS_AVAILABLE = False
 
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+
 # ------------------- MEDICODE ASISTAN SINIFI -------------------
 class MedicodeAsistan:
-    def __init__(self, model_path="gorkemgoknar/gpt2-small-turkish", saglik_dosyasi="dataset.json"):
+    def __init__(self, model_path="gorkemgoknar/gpt2-small-turkish", saglik_dosyasi=os.path.join(KLASOR, "dataset.json")):
         print("🔄 Medicode Asistan yükleniyor...")
         
         if not TRANSFORMERS_AVAILABLE:
             print("❌ Transformers kütüphanesi kullanılamıyor!")
             self.model = None
             self.tokenizer = None
-            self.saglik_bilgileri = {}
+            self.saglik_bilgileri = self._saglik_bilgilerini_yukle(saglik_dosyasi)
             return
         
         # Model yükle
@@ -271,7 +273,7 @@ class MedicodeAsistan:
         # Model ile cevap üret
         try:
             input_text = f"S: {soru}\nC:"
-            inputs = self.tokenizer.encode(input_text, return_tensors="pt")
+            inputs = self.tokenizer.encode(input_text, return_tensors="pt").to(self.model.device)
             
             with torch.no_grad():
                 outputs = self.model.generate(
@@ -555,12 +557,12 @@ class LocationDialog(QDialog):
         self.il_combo = QComboBox()
         self.il_combo.addItems(["İstanbul", "Ankara", "İzmir", "Bursa", "Antalya"])
         self.ilce_combo = QComboBox()
-        self.ilce_combo.addItems(["İlçe Seçiniz"])
         self.il_combo.currentTextChanged.connect(self.ilce_guncelle)
+        self.ilce_guncelle(self.il_combo.currentText())
         layout.addRow("🏙️ İl:", self.il_combo)
         layout.addRow("🏘️ İlçe:", self.ilce_combo)
         
-        self.ok_button = AnimatedButton("📍 Nöbetçi Eczaneleri Bul")
+        self.ok_button = AnimatedButton("📍 Nöbetçi Eczane Ara")
         self.ok_button.clicked.connect(self.accept)
         layout.addRow(self.ok_button)
         self.setLayout(layout)
@@ -689,7 +691,7 @@ class AdvancedSaglikAsistani(QWidget):
         
         self.send_button = AnimatedButton("📤 Gönder")
         self.send_button.setMinimumHeight(55)
-        self.send_button.setFixedWidth(120)
+        self.send_button.setFixedWidth(150)
         self.send_button.clicked.connect(self.gonder)
         
         input_layout.addWidget(self.input_box)
@@ -707,7 +709,7 @@ class AdvancedSaglikAsistani(QWidget):
 • {konu_sayisi} farklı sağlık konusunda bilgi almak
 • Belirtiler hakkında soru sormak  
 • Sağlıklı yaşam önerileri almak
-• Nöbetçi eczaneleri bulmak
+• Nöbetçi eczaneleri internette aramak
 
 💡 **Hızlı erişim için:**
 • '**konular**' yazın veya 📚 butonuna tıklayın
@@ -729,15 +731,23 @@ class AdvancedSaglikAsistani(QWidget):
         self.mesajlar.append((kim, mesaj))
         self.chat_guncelle()
 
+    @staticmethod
+    def _html_yap(mesaj):
+        """Düz metni güvenli HTML'e çevirir; **metin** kalın yazılır"""
+        metin = html.escape(mesaj.strip())
+        metin = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", metin)
+        return metin.replace("\n", "<br>")
+
     def chat_guncelle(self):
-        self.chat_area.clear()
+        # Tek seferde kurulur; append() önceki mesajın rengini sonrakine taşıyor
+        parcalar = []
         
         for kim, mesaj in self.mesajlar:
             if kim == "Sen":
                 # Kullanıcı mesajları - MAVİ ve BEYAZ
-                self.chat_area.append(f"""
+                parcalar.append(f"""
 <div style='
-    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #1976D2, stop:1 #1565C0);
+    background-color: #1976D2;
     color: white; 
     padding: 20px 25px; 
     border-radius: 25px 25px 5px 25px; 
@@ -747,12 +757,12 @@ class AdvancedSaglikAsistani(QWidget):
     font-family: "Segoe UI", Arial, sans-serif;
 '>
 <strong>👤 Siz:</strong><br>
-{mesaj}
+{self._html_yap(mesaj)}
 </div>
                 """)
             else:
                 # Asistan mesajları - BEYAZ ARKAPLAN, SİYAH YAZI
-                self.chat_area.append(f"""
+                parcalar.append(f"""
 <div style='
     background: white;
     color: #2c3e50; 
@@ -766,9 +776,11 @@ class AdvancedSaglikAsistani(QWidget):
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 '>
 <strong>🤖 Medicode:</strong><br>
-{mesaj.replace(chr(10), '<br>')}
+{self._html_yap(mesaj)}
 </div>
                 """)
+        
+        self.chat_area.setHtml("".join(parcalar))
         
         # En son mesaja scroll yap
         self.chat_area.verticalScrollBar().setValue(
@@ -789,6 +801,10 @@ class AdvancedSaglikAsistani(QWidget):
         
         self.chat_yaz("Sen", mesaj)
         self.input_box.clear()
+        
+        if "nöbetçi" in mesaj.lower() or "eczane" in mesaj.lower():
+            self.nobetci_eczane_bul()
+            return
         
         # Medicode Asistan ile cevap al
         try:
@@ -887,20 +903,19 @@ class AdvancedSaglikAsistani(QWidget):
             ilce = dialog.ilce_combo.currentText()
             self.chat_yaz("Sen", f"📍 {il} / {ilce} bölgesindeki nöbetçi eczaneleri göster")
             
-            # Örnek eczane verileri
-            eczaneler = [
-                f"{ilce} Merkez Eczanesi - 📞 0212 123 4567",
-                f"{ilce} Sağlık Eczanesi - 📞 0212 234 5678", 
-                f"{ilce} Şifa Eczanesi - 📞 0212 345 6789",
-                f"{ilce} Acil Eczanesi - 📞 0212 456 7890"
-            ]
+            # Nöbet listesi her gün değişir; uygulama liste tutmaz, güncel aramayı tarayıcıda açar
+            url = QUrl("https://www.google.com/search")
+            sorgu = QUrlQuery()
+            sorgu.addQueryItem("q", f"{il} {ilce} nöbetçi eczane")
+            url.setQuery(sorgu)
+            acildi = QDesktopServices.openUrl(url)
             
-            mesaj = f"🏥 **{il} / {ilce} NÖBETÇİ ECZANELER**\n\n"
-            mesaj += "─────────────────────────────────────\n\n"
-            for eczane in eczaneler:
-                mesaj += f"💊 {eczane}\n\n"
-            mesaj += "📞 **Acil durumlarda:** 112\n"
-            mesaj += "💡 **Not:** Listeler güncellenmektedir."
+            if acildi:
+                mesaj = f"🏥 **{il} / {ilce}** için nöbetçi eczane araması tarayıcınızda açıldı.\n\n"
+            else:
+                mesaj = f"❌ Tarayıcı açılamadı. İnternette '{il} {ilce} nöbetçi eczane' diye arayın.\n\n"
+            mesaj += "💡 **Not:** Gitmeden önce eczaneyi telefonla arayıp nöbetçi olduğunu doğrulayın.\n"
+            mesaj += "📞 **Acil durumlarda:** 112"
             
             self.chat_yaz("Asistan", mesaj)
 
